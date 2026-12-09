@@ -20,9 +20,11 @@ Pythia-6.9B needs about 16 GB of GPU memory in fp16.
 |---|---|---|
 | PA-MIA, Tables 8-9 (PA-MIA rows) | `scripts/run_pamia.sh` | `results/pamia/<dataset>/summary.csv` |
 | SimMIA and SaMIA baselines | `scripts/run_baselines.sh` | `results/simmia`, `results/samia` |
-| Table 6, positional AUC (Sec. 2.2) | `analysis/property_signals.py` | `results/property_signals/` |
-| Table 7, reweighting (Sec. 2.3) | `analysis/reweighting.py` | `results/reweighting.csv` |
-| Shared errors (Sec. 2.4) | `analysis/align_scores.py`, `analysis/joint_errors.py` | `results/joint_errors.csv` |
+| Table 8 PETAL, Zlib, Min-K% rows | `baselines/petal_likelihood.py` | `results/petal_likelihood.csv` |
+| Table 5, NLL category emphasis | `analysis/nll_categories.py` | `results/nll_categories.csv` |
+| Table 6, positional AUC (Sec. 2.1) | `analysis/property_signals.py` | `results/property_signals/` |
+| Table 7, reweighting (Sec. 2.2) | `analysis/reweighting.py` | `results/reweighting.csv` |
+| Shared errors (Sec. 2.3) | `analysis/align_scores.py`, `analysis/joint_errors.py` | `results/joint_errors.csv` |
 | Table 9, learned alternatives | `experiments/learned_alternatives.py` | `results/main_fold_results.csv` |
 | Table 9, diagnostic predictors | `experiments/diagnostics.py` | `results/diagnostics.json` |
 | Table 11, domain specificity | `experiments/domain_specificity.py` | `results/transfer_results.csv` |
