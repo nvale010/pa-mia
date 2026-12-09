@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pamia"
+version = "1.0.0"
+description = "PA-MIA: property-aware score aggregation for black-box membership inference against LLMs"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.0",
+    "transformers>=4.52",
+    "accelerate>=0.20",
+    "sentence-transformers>=3.3",
+    "datasets~=2.21",
+    "huggingface_hub>=0.30",
+    "numpy>=1.24",
+    "pandas>=2.0",
+    "scikit-learn>=1.3",
+    "scipy>=1.10",
+    "nltk>=3.8",
+    "joblib>=1.3",
+    "matplotlib>=3.7",
+    "tqdm>=4.65",
+]
+
+[project.scripts]
+pamia = "pamia.run:cli_main"
+pamia-train = "pamia.train:main"
+
+[tool.setuptools.packages.find]
+include = ["pamia*"]
